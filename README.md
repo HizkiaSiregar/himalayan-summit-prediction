@@ -66,8 +66,8 @@ Choose **Runtime, Run all**. The notebook loads the data from the TidyTuesday re
 **Locally:**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/HizkiaSiregar/himalayan-summit-prediction.git
+cd himalayan-summit-prediction
 pip install pandas numpy matplotlib seaborn scikit-learn statsmodels jupyter
 jupyter notebook NOTEBOOK_FILENAME.ipynb
 ```
