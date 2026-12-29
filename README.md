@@ -74,7 +74,7 @@ jupyter notebook NOTEBOOK_FILENAME.ipynb
 
 ## Tools
 
-Python, pandas, NumPy, scikit-learn, statsmodels, matplotlib. Claude (Anthropic) assisted with the notebook code and report drafting, as stated in the GenAI declaration of the report.
+Python, pandas, NumPy, scikit-learn, statsmodels, matplotlib.
 
 ## Limitations
 
